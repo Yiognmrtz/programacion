@@ -46,3 +46,12 @@ este repositorio es para guardar proyectos y ejercicios del modulo de *Programac
 | Ejercicio | Descripción |
 | :--- | :--- |
 | **Ejercicio 1 ** | Cuenta atras cohete a la luna https://github.com/Yiognmrtz/programacion/blob/main/Tema05/CuentaAtras.java|
+
+
+
+## Proyectos
+
+
+| **Proyecto 1 trimestre** | Generador de contraseñas |
+
+| ... | ... |
