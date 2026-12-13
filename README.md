@@ -52,6 +52,6 @@ este repositorio es para guardar proyectos y ejercicios del modulo de *Programac
 ## Proyectos
 
 
-| **Proyecto 1 trimestre** | Generador de contraseñas |
+| **Proyecto 1 trimestre** | Generador de contraseñas https://github.com/Yiognmrtz/programacion/tree/main/Proyecto_Generador_Contrasenas/GeneradorContrasenas |
 
 | ... | ... |
