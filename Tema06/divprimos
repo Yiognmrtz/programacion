@@ -1,0 +1,38 @@
+
+public class DivisoresPrimos {
+
+    public static void main(String[] args) {
+
+        int numero = 12;
+
+        int resultado = contarDivisoresPrimos(numero);
+
+        System.out.println("El numero de divisores primos es: " + resultado);
+    }
+
+    public static int contarDivisoresPrimos(int numero) {
+
+        int contador = 0;
+
+        for (int i = 2; i <= numero; i++) {
+
+            if (numero % i == 0 && esPrimo(i)) {
+                contador++;
+            }
+        }
+
+        return contador;
+    }
+
+    public static boolean esPrimo(int numero) {
+
+        for (int i = 2; i < numero; i++) {
+
+            if (numero % i == 0) {
+                return false;
+            }
+        }
+
+        return true;
+    }
+}
