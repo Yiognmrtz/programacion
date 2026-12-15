@@ -1,0 +1,36 @@
+public class NumerosAmigos {
+
+    public static void main(String[] args) {
+
+        int numero1 = 220;
+        int numero2 = 284;
+
+        if (sonAmigos(numero1, numero2)) {
+            System.out.println("Los numeros son amigos");
+        } else {
+            System.out.println("Los numeros no son amigos");
+        }
+    }
+
+    public static boolean sonAmigos(int numero1, int numero2) {
+
+        int suma1 = 0;
+        int suma2 = 0;
+
+        // Sumamos los divisores del primer numero
+        for (int i = 1; i < numero1; i++) {
+            if (numero1 % i == 0) {
+                suma1 += i;
+            }
+        }
+
+        // Sumamos los divisores del segundo numero
+        for (int i = 1; i < numero2; i++) {
+            if (numero2 % i == 0) {
+                suma2 += i;
+            }
+        }
+
+        return suma1 == numero2 && suma2 == numero1;
+    }
+}
