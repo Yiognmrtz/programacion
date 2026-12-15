@@ -1,0 +1,28 @@
+
+public class PalabraAleatoria {
+
+    public static void main(String[] args) {
+
+        char[] letras = new char[5];
+
+        for (int i = 0; i < letras.length; i++) {
+
+            letras[i] = (char) (Math.random() * 26 + 65);
+
+        }
+
+        System.out.println("Mayusculas:");
+
+        for (int i = 0; i < letras.length; i++) {
+            System.out.print(letras[i]);
+        }
+
+        System.out.println();
+
+        System.out.println("Minusculas:");
+
+        for (int i = 0; i < letras.length; i++) {
+            System.out.print((char) (letras[i] + 32));
+        }
+    }
+}
